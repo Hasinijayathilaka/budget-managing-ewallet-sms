@@ -38,11 +38,13 @@ The main components include:
 
 The Jupyter Notebook contains the research implementation and experiments.
 
-## Research Output
+## Research Outputs
 
-**“AI-Powered Smart Wallet for Personalized Financial Management through SMS Data Extraction and Analysis”**
+This research has resulted in two conference publications:
 
-Presented in the ICDS 2025 proceedings.
+1. **“AI-Powered Smart Wallet for Personalized Financial Management through SMS Data Extraction and Analysis”** — ICDS 2025 proceedings.
+
+2. **“NLP-Based Financial Data Extraction from SMS for Intelligent Personal Finance Management”** — ASBIRES 2025 conference proceedings.
 
 ## Author
 
