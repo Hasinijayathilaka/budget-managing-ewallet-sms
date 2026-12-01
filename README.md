@@ -1,16 +1,52 @@
-# flutter_application_1
+# AI-Powered Smart Wallet for Personalized Financial Management
 
-A new Flutter project.
+## Overview
 
-## Getting Started
+This project explores the use of natural language processing to simplify personal financial management through the automatic extraction and classification of information from SMS messages.
 
-This project is a starting point for a Flutter application.
+The system was developed to help users organize financial information received through bank, card, and utility messages and make it easier to understand their everyday financial activities.
 
-A few resources to get you started if this is your first Flutter project:
+## Research Objective
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The main objective was to develop a smart wallet that could identify useful financial information from SMS messages and organize it into meaningful categories.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+I was particularly interested in reducing the need for users to manually track their transactions and expenses.
+
+## Approach
+
+The project combines natural language processing and mobile application development.
+
+The main components include:
+
+- **SMS Processing:** Extracting relevant information from financial SMS messages.
+- **Text Preprocessing:** Cleaning and preparing message content for classification.
+- **Text Classification:** Identifying and categorizing financial information.
+- **Backend Development:** Implementing the processing functionality using Flask.
+- **Mobile Application:** Developing a Flutter-based interface for users.
+
+## Technologies
+
+- Python
+- Natural Language Processing (NLP)
+- TF-IDF
+- Machine Learning
+- Flask
+- Flutter
+- Firebase
+
+## Repository Contents
+
+The Jupyter Notebook contains the research implementation and experiments.
+
+## Research Output
+
+**“AI-Powered Smart Wallet for Personalized Financial Management through SMS Data Extraction and Analysis”**
+
+Presented in the ICDS 2025 proceedings.
+
+## Author
+
+**Hasini Jayathilaka**
+
+BSc (Joint Major) Computing and Information Systems and Mathematics  
+Wayamba University of Sri Lanka
